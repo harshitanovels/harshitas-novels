@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harshita's Novels</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, "Times New Roman", serif;
+}
+
+body{
+    background:#fffaf7;
+    color:#33252a;
+}
+
+/* HEADER */
+
+header{
+    background:#5a3048;
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:22px;
+    font-family:Arial,sans-serif;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:500px;
+    padding:80px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+    linear-gradient(
+        rgba(90,48,72,.78),
+        rgba(90,48,72,.78)
+    ),
+    url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#5a3048;
+    font-size:17px;
+    cursor:pointer;
+}
+
+/* SECTION */
+
+.section{
+    padding:60px 7%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+/* NOVELS */
+
+.novel-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.novel-card{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.novel-card:hover{
+    transform:translateY(-8px);
+}
+
+.novel-card img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+}
+
+.novel-info{
+    padding:22px;
+}
+
+.novel-info h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.novel-info p{
+    color:#76666c;
+    line-height:1.6;
+}
+
+.tag{
+    display:inline-block;
+    margin:12px 0;
+    padding:6px 12px;
+    background:#f2e2ea;
+    color:#5a3048;
+    border-radius:20px;
+    font-family:Arial,sans-serif;
+    font-size:13px;
+}
+
+.read-btn{
+    display:inline-block;
+    margin-top:10px;
+    background:#5a3048;
+    color:white;
+    padding:10px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    font-family:Arial,sans-serif;
+}
+
+/* CHAPTERS */
+
+.chapter-list{
+    max-width:800px;
+    margin:auto;
+}
+
+.chapter{
+    background:white;
+    padding:20px;
+    margin-bottom:12px;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,.05);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.chapter a{
+    color:#5a3048;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* READER */
+
+.reader{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:50px 7%;
+    box-shadow:0 5px 30px rgba(0,0,0,.06);
+}
+
+.reader h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.reader .author{
+    text-align:center;
+    color:#8b707b;
+    margin-bottom:40px;
+}
+
+.reader p{
+    font-size:20px;
+    line-height:2;
+    margin-bottom:25px;
+}
+
+/* ABOUT */
+
+.about{
+    background:#f5eaf0;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#33252a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:5px;
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .chapter{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+📖 Harshita's Novels
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#novels">Novels</a>
+
+<a href="#chapters">Chapters</a>
+
+<a href="#about">About</a>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Stories That Stay With You ✨
+</h1>
+
+<p>
+Welcome to Harshita's Novels —  
+जहाँ हर कहानी अपने साथ एक नई दुनिया लेकर आती है।
+प्यार, रिश्ते, सपने और अनकहे एहसासों की कहानियाँ पढ़िए।
+</p>
+
+<button onclick="scrollToNovels()">
+Start Reading 📖
+</button>
+
+</div>
+
+</section>
+
+
+<!-- NOVELS -->
+
+<section class="section" id="novels">
+
+<h2 class="section-title">
+✨ Featured Novels
+</h2>
+
+
+<div class="novel-grid">
+
+
+<!-- NOVEL 1 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e">
+
+<div class="novel-info">
+
+<span class="tag">
+Romance
+</span>
+
+<h3>
+हमसफ़र
+</h3>
+
+<p>
+दो अनजान लोगों की कहानी,
+जो धीरे-धीरे एक-दूसरे की दुनिया बन जाते हैं।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+<!-- NOVEL 2 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1511108690759-009324a90311">
+
+<div class="novel-info">
+
+<span class="tag">
+Love Story
+</span>
+
+<h3>
+अधूरी मोहब्बत
+</h3>
+
+<p>
+एक ऐसी कहानी जिसमें प्यार है,
+लेकिन किस्मत का फैसला कुछ और है।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+<!-- NOVEL 3 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794">
+
+<div class="novel-info">
+
+<span class="tag">
+Life
+</span>
+
+<h3>
+एक नई शुरुआत
+</h3>
+
+<p>
+कभी-कभी जिंदगी हमें वहीं से शुरू
+करने का मौका देती है जहाँ सब खत्म लगता है।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- CHAPTERS -->
+
+<section class="section" id="chapters">
+
+<h2 class="section-title">
+📚 Latest Chapters
+</h2>
+
+
+<div class="chapter-list">
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 01 — पहली मुलाकात
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 02 — अनकहा एहसास
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 03 — एक वादा
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 04 — फिर से मुलाकात
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- READER -->
+
+<section class="section" id="reader">
+
+<div class="reader">
+
+<h1>
+Chapter 01 — पहली मुलाकात
+</h1>
+
+<div class="author">
+Written by Harshita ✍️
+</div>
+
+<p>
+कहानी की शुरुआत एक बिल्कुल आम सुबह से हुई थी।
+उसे क्या पता था कि आज का दिन उसकी जिंदगी में
+एक ऐसा मोड़ लेकर आने वाला है जिसे वह कभी भूल नहीं पाएगी।
+</p>
+
+<p>
+वह खिड़की के पास बैठी बाहर देख रही थी।
+हवा में हल्की सी ठंडक थी और आसमान पर बादल छाए हुए थे।
+तभी दरवाजे पर दस्तक हुई।
+</p>
+
+<p>
+उसने धीरे से दरवाजा खोला और सामने खड़े उस इंसान को देखा।
+कुछ पल के लिए जैसे वक्त वहीं रुक गया।
+दोनों एक-दूसरे को देखते रहे,
+लेकिन किसी ने कुछ नहीं कहा।
+</p>
+
+<p>
+शायद कुछ कहानियाँ शब्दों से नहीं,
+बल्कि एक छोटी सी मुलाकात से शुरू होती हैं।
+</p>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+<h2 class="section-title">
+🌸 About the Author
+</h2>
+
+<p>
+नमस्ते! मैं Harshita हूँ।
+मुझे कहानियाँ लिखना और किरदारों के जरिए
+भावनाओं की एक नई दुनिया बनाना पसंद है।
+यह वेबसाइट मेरी कहानियों और novels को
+आप तक पहुँचाने की एक छोटी सी कोशिश है।
+</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Harshita's Novels
+</p>
+
+<p>
+Every story has a soul. ✨
+</p>
+
+</footer>
+
+
+<script>
+
+function scrollToNovels(){
+
+document
+.getElementById("novels")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harshita's Novels</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, "Times New Roman", serif;
+}
+
+body{
+    background:#fffaf7;
+    color:#33252a;
+}
+
+/* HEADER */
+
+header{
+    background:#5a3048;
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:22px;
+    font-family:Arial,sans-serif;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:500px;
+    padding:80px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+    linear-gradient(
+        rgba(90,48,72,.78),
+        rgba(90,48,72,.78)
+    ),
+    url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:750px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#5a3048;
+    font-size:17px;
+    cursor:pointer;
+}
+
+/* SECTION */
+
+.section{
+    padding:60px 7%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+/* NOVELS */
+
+.novel-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.novel-card{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.novel-card:hover{
+    transform:translateY(-8px);
+}
+
+.novel-card img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+}
+
+.novel-info{
+    padding:22px;
+}
+
+.novel-info h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.novel-info p{
+    color:#76666c;
+    line-height:1.6;
+}
+
+.tag{
+    display:inline-block;
+    margin:12px 0;
+    padding:6px 12px;
+    background:#f2e2ea;
+    color:#5a3048;
+    border-radius:20px;
+    font-family:Arial,sans-serif;
+    font-size:13px;
+}
+
+.read-btn{
+    display:inline-block;
+    margin-top:10px;
+    background:#5a3048;
+    color:white;
+    padding:10px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    font-family:Arial,sans-serif;
+}
+
+/* CHAPTERS */
+
+.chapter-list{
+    max-width:800px;
+    margin:auto;
+}
+
+.chapter{
+    background:white;
+    padding:20px;
+    margin-bottom:12px;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,.05);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.chapter a{
+    color:#5a3048;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* READER */
+
+.reader{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:50px 7%;
+    box-shadow:0 5px 30px rgba(0,0,0,.06);
+}
+
+.reader h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.reader .author{
+    text-align:center;
+    color:#8b707b;
+    margin-bottom:40px;
+}
+
+.reader p{
+    font-size:20px;
+    line-height:2;
+    margin-bottom:25px;
+}
+
+/* ABOUT */
+
+.about{
+    background:#f5eaf0;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#33252a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav a{
+        margin:5px;
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .chapter{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+📖 Harshita's Novels
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#novels">Novels</a>
+
+<a href="#chapters">Chapters</a>
+
+<a href="#about">About</a>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Stories That Stay With You ✨
+</h1>
+
+<p>
+Welcome to Harshita's Novels —  
+जहाँ हर कहानी अपने साथ एक नई दुनिया लेकर आती है।
+प्यार, रिश्ते, सपने और अनकहे एहसासों की कहानियाँ पढ़िए।
+</p>
+
+<button onclick="scrollToNovels()">
+Start Reading 📖
+</button>
+
+</div>
+
+</section>
+
+
+<!-- NOVELS -->
+
+<section class="section" id="novels">
+
+<h2 class="section-title">
+✨ Featured Novels
+</h2>
+
+
+<div class="novel-grid">
+
+
+<!-- NOVEL 1 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e">
+
+<div class="novel-info">
+
+<span class="tag">
+Romance
+</span>
+
+<h3>
+हमसफ़र
+</h3>
+
+<p>
+दो अनजान लोगों की कहानी,
+जो धीरे-धीरे एक-दूसरे की दुनिया बन जाते हैं।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+<!-- NOVEL 2 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1511108690759-009324a90311">
+
+<div class="novel-info">
+
+<span class="tag">
+Love Story
+</span>
+
+<h3>
+अधूरी मोहब्बत
+</h3>
+
+<p>
+एक ऐसी कहानी जिसमें प्यार है,
+लेकिन किस्मत का फैसला कुछ और है।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+<!-- NOVEL 3 -->
+
+<div class="novel-card">
+
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794">
+
+<div class="novel-info">
+
+<span class="tag">
+Life
+</span>
+
+<h3>
+एक नई शुरुआत
+</h3>
+
+<p>
+कभी-कभी जिंदगी हमें वहीं से शुरू
+करने का मौका देती है जहाँ सब खत्म लगता है।
+</p>
+
+<a class="read-btn"
+href="#chapters">
+Read Novel →
+</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- CHAPTERS -->
+
+<section class="section" id="chapters">
+
+<h2 class="section-title">
+📚 Latest Chapters
+</h2>
+
+
+<div class="chapter-list">
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 01 — पहली मुलाकात
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 02 — अनकहा एहसास
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 03 — एक वादा
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+<div class="chapter">
+
+<div>
+
+<strong>
+Chapter 04 — फिर से मुलाकात
+</strong>
+
+<p>
+हमसफ़र
+</p>
+
+</div>
+
+<a href="#reader">
+Read →
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- READER -->
+
+<section class="section" id="reader">
+
+<div class="reader">
+
+<h1>
+Chapter 01 — पहली मुलाकात
+</h1>
+
+<div class="author">
+Written by Harshita ✍️
+</div>
+
+<p>
+कहानी की शुरुआत एक बिल्कुल आम सुबह से हुई थी।
+उसे क्या पता था कि आज का दिन उसकी जिंदगी में
+एक ऐसा मोड़ लेकर आने वाला है जिसे वह कभी भूल नहीं पाएगी।
+</p>
+
+<p>
+वह खिड़की के पास बैठी बाहर देख रही थी।
+हवा में हल्की सी ठंडक थी और आसमान पर बादल छाए हुए थे।
+तभी दरवाजे पर दस्तक हुई।
+</p>
+
+<p>
+उसने धीरे से दरवाजा खोला और सामने खड़े उस इंसान को देखा।
+कुछ पल के लिए जैसे वक्त वहीं रुक गया।
+दोनों एक-दूसरे को देखते रहे,
+लेकिन किसी ने कुछ नहीं कहा।
+</p>
+
+<p>
+शायद कुछ कहानियाँ शब्दों से नहीं,
+बल्कि एक छोटी सी मुलाकात से शुरू होती हैं।
+</p>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+<h2 class="section-title">
+🌸 About the Author
+</h2>
+
+<p>
+नमस्ते! मैं Harshita हूँ।
+मुझे कहानियाँ लिखना और किरदारों के जरिए
+भावनाओं की एक नई दुनिया बनाना पसंद है।
+यह वेबसाइट मेरी कहानियों और novels को
+आप तक पहुँचाने की एक छोटी सी कोशिश है।
+</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Harshita's Novels
+</p>
+
+<p>
+Every story has a soul. ✨
+</p>
+
+</footer>
+
+
+<script>
+
+function scrollToNovels(){
+
+document
+.getElementById("novels")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+
+</body>
+</html>
